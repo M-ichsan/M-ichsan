@@ -1,16 +1,43 @@
-## Hi there 👋
+# Ichsan
 
-<!--
-**M-ichsan/M-ichsan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Developer / Designer**
 
-Here are some ideas to get you started:
+Building software and interactive experiences through code and design.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### Selected Work
+
+**Portfolio**  
+An interactive portfolio built around a detective investigation desk.
+
+**Medi**  
+A web project focused on interface design and digital experiences.
+
+**Bubble Blitz**  
+An experimental game project.
+
+**Fallen Genesis: Pocket Fight**  
+A game project set in an original fictional universe.
+
+---
+
+### Focus
+
+Software Development · UI Design · Game Development · Creative Technology · AI
+
+### Stack
+
+HTML · CSS · JavaScript · PHP · Git · GitHub · Figma
+
+---
+
+### Currently Exploring
+
+Software architecture, interactive systems, and creative applications of AI.
+
+---
+
+[GitHub](https://github.com/M-ichsan)
+
+*Ideas, built into reality.*
