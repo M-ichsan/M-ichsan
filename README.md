@@ -28,7 +28,14 @@ Software Development · UI Design · Game Development · Creative Technology · 
 
 ### Stack
 
-HTML · CSS · JavaScript · PHP · Git · GitHub · Figma
+**Languages**
+HTML · CSS · JavaScript · PHP · TypeScript
+
+**Frameworks & Libraries**
+Astro · React · Tailwind CSS · Framer Motion
+
+**Tools**
+Git · GitHub · Figma
 
 ---
 
