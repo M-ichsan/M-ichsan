@@ -9,20 +9,16 @@
 <h2><img src="assets/icons/sections/selected-work.png" width="40" align="absmiddle" alt="Briefcase icon">&nbsp; Selected Work</h2>
 
 <br clear="left">
-<img src="assets/icons/projects/portfolio.png" width="48" align="left" alt="Portfolio project icon: a written sheet of paper">
-<p><b>Portfolio</b><br>An interactive portfolio built around a detective investigation desk.</p>
+<p><img src="assets/icons/projects/portfolio.png" width="48" align="left" alt="Portfolio project icon: a written sheet of paper"><b>Portfolio</b><br>An interactive portfolio built around a detective investigation desk.</p>
 <br clear="left">
 
-<img src="assets/icons/projects/medi.png" width="48" align="left" alt="Medi project icon: a grey letter M mark">
-<p><b>Medi</b><br>A web project focused on interface design and digital experiences.</p>
+<p><img src="assets/icons/projects/medi.png" width="48" align="left" alt="Medi project icon: a grey letter M mark"><b>Medi</b><br>A web project focused on interface design and digital experiences.</p>
 <br clear="left">
 
-<img src="assets/icons/projects/bubble-blitz.png" width="48" align="left" alt="Bubble Blitz project icon: a round blue bubble with a squinting face">
-<p><b>Bubble Blitz</b><br>An experimental game project.</p>
+<p><img src="assets/icons/projects/bubble-blitz.png" width="48" align="left" alt="Bubble Blitz project icon: a round blue bubble with a squinting face"><b>Bubble Blitz</b><br>An experimental game project.</p>
 <br clear="left">
 
-<img src="assets/icons/projects/fallen-genesis-mortyx.png" width="48" align="left" alt="Fallen Genesis: Pocket Fight icon: the green head of Mortyx">
-<p><b>Fallen Genesis: Pocket Fight</b><br>A game project set in an original fictional universe.</p>
+<p><img src="assets/icons/projects/fallen-genesis-mortyx.png" width="48" align="left" alt="Fallen Genesis: Pocket Fight icon: the green head of Mortyx"><b>Fallen Genesis: Pocket Fight</b><br>A game project set in an original fictional universe.</p>
 <br clear="left">
 
 <!-- Focus -->
