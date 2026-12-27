@@ -9,22 +9,22 @@
 <h2><img src="assets/icons/sections/selected-work.png" width="40" align="absmiddle" alt="Briefcase icon">&nbsp; Selected Work</h2>
 
 <br clear="left">
-<img src="assets/icons/projects/portfolio.png" width="72" align="left" alt="Portfolio project icon: a written sheet of paper">
+<img src="assets/icons/projects/portfolio.png" width="72" align="left" vspace="20" alt="Portfolio project icon: a written sheet of paper">
 <h3>Portfolio</h3>
 <p>An interactive portfolio built around a detective investigation desk.</p>
 <br clear="left">
 
-<img src="assets/icons/projects/medi.png" width="72" align="left" alt="Medi project icon: a grey letter M mark">
+<img src="assets/icons/projects/medi.png" width="72" align="left" vspace="20" alt="Medi project icon: a grey letter M mark">
 <h3>Medi</h3>
 <p>A web project focused on interface design and digital experiences.</p>
 <br clear="left">
 
-<img src="assets/icons/projects/bubble-blitz.png" width="72" align="left" alt="Bubble Blitz project icon: a round blue bubble with a squinting face">
+<img src="assets/icons/projects/bubble-blitz.png" width="72" align="left" vspace="20" alt="Bubble Blitz project icon: a round blue bubble with a squinting face">
 <h3>Bubble Blitz</h3>
 <p>An experimental game project.</p>
 <br clear="left">
 
-<img src="assets/icons/projects/fallen-genesis-mortyx.png" width="72" align="left" alt="Fallen Genesis: Pocket Fight icon: the green head of Mortyx">
+<img src="assets/icons/projects/fallen-genesis-mortyx.png" width="72" align="left" vspace="20" alt="Fallen Genesis: Pocket Fight icon: the green head of Mortyx">
 <h3>Fallen Genesis: Pocket Fight</h3>
 <p>A game project set in an original fictional universe.</p>
 <br clear="left">
