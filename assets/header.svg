@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="380" viewBox="0 0 900 380" role="img" aria-labelledby="title desc">
+  <title id="title">Ichsan, Developer / Designer</title>
+  <desc id="desc">Building software and interactive experiences through code and design.</desc>
+
+  <!-- Card -->
+  <rect x="0.5" y="0.5" width="899" height="379" rx="14" fill="#111214" stroke="#2a2c31"/>
+
+  <!-- Role -->
+  <text x="60" y="82" fill="#9a9ca3" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="28" letter-spacing="3">DEVELOPER / DESIGNER</text>
+
+  <!-- Name -->
+  <text x="54" y="220" fill="#f1eee7" font-family="Georgia, 'Times New Roman', serif" font-size="140" letter-spacing="-3">Ichsan</text>
+
+  <!-- Divider -->
+  <line x1="60" y1="258" x2="840" y2="258" stroke="#303238"/>
+
+  <!-- Tagline -->
+  <g fill="#c9c7c1" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="32">
+    <text x="60" y="308">Building software and interactive experiences</text>
+    <text x="60" y="346">through code and design.</text>
+  </g>
+</svg>
